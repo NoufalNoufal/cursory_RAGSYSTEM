@@ -1,0 +1,11 @@
+[
+  {
+    "id": "acme-0001",
+    "source": "social",
+    "posted_at": "2025-04-06",
+    "author": "Acme Newsroom",
+    "body": "Coverage noted loyalty rewards app refresh delivered a smoother customer experience than previous releases. Some reports referenced operational constraints in two markets. On social channels, users focused on practical day-to-day impact.",
+    "url": "https://acme.example/social/1",
+    "sentiment": "positive"
+  }
+]

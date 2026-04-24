@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hr-001",
+    "question": "Was there contradictory reporting about Acme One overheating incidents?",
+    "human_response": "Yes. Reporting was contradictory: one news item said no overheating incidents were recorded, while another reported three incidents during field testing.",
+    "citation_doc_ids": ["acme-contradict-001", "acme-contradict-002"]
+  },
+  {
+    "id": "hr-002",
+    "question": "How did sentiment about the new launch change before vs after 2025-04-10?",
+    "human_response": "Sentiment shifted more negative after 2025-04-10. Earlier discussion had stronger positive signals, while later coverage included more criticism and mixed reactions.",
+    "citation_doc_ids": ["acme-anchor-002", "acme-anchor-003", "acme-anchor-013"]
+  },
+  {
+    "id": "hr-003",
+    "question": "Show negative news before 2025-02-10.",
+    "human_response": "Before 2025-02-10, negative news includes reports about support delays and operational complaints, such as items like acme-0369 and acme-1497.",
+    "citation_doc_ids": ["acme-0369", "acme-1497"]
+  },
+  {
+    "id": "hr-004",
+    "question": "What changed in social sentiment after 2026-01-01?",
+    "human_response": "After 2026-01-01, social sentiment improved around product stability and updates, with more positive posts, though discussion remained somewhat mixed overall.",
+    "citation_doc_ids": ["acme-anchor-012"]
+  },
+  {
+    "id": "hr-005",
+    "question": "Which report said there were no overheating incidents in Acme One tests?",
+    "human_response": "The report mapped to acme-contradict-001 stated that Acme One battery tests passed and no overheating incidents were recorded.",
+    "citation_doc_ids": ["acme-contradict-001"]
+  },
+  {
+    "id": "hr-006",
+    "question": "Which report claimed three overheating incidents during field testing?",
+    "human_response": "The report mapped to acme-contradict-002 claimed that Acme One had three overheating incidents during field testing.",
+    "citation_doc_ids": ["acme-contradict-002"]
+  },
+  {
+    "id": "hr-007",
+    "question": "What negative news mentioned warehouse automation causing shipping delays?",
+    "human_response": "A negative news report around acme-anchor-003 linked the warehouse automation rollout to temporary shipping delays.",
+    "citation_doc_ids": ["acme-anchor-003"]
+  },
+  {
+    "id": "hr-008",
+    "question": "Which social posts praised eco-friendly packaging and cleaner design?",
+    "human_response": "A positive social item around acme-anchor-002 praised Acme Co.'s eco-friendly packaging launch and cleaner design.",
+    "citation_doc_ids": ["acme-anchor-002"]
+  },
+  {
+    "id": "hr-009",
+    "question": "How did customer-support sentiment change from early April to late April 2025?",
+    "human_response": "Customer-support sentiment stayed mostly negative through April, with repeated complaints about long wait times in both news and social posts.",
+    "citation_doc_ids": ["acme-anchor-001", "acme-anchor-008"]
+  },
+  {
+    "id": "hr-010",
+    "question": "What was the difference between news sentiment and social sentiment in early 2026?",
+    "human_response": "In early 2026, news coverage included criticism and mixed framing, while social posts showed stronger positive reactions to battery stability and faster updates.",
+    "citation_doc_ids": ["acme-anchor-011", "acme-anchor-012", "acme-anchor-013"]
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "mr-001",
+    "question": "Was there contradictory reporting about Acme One overheating?",
+    "model_response": "Reports conflict: one source says there were no overheating incidents, while another reports overheating incidents during field testing.",
+    "citation_doc_ids": ["acme-contradict-002", "acme-contradict-001"],
+    "applied_filters": {"source": "news"},
+    "retrieved_context": [
+      "acme-contradict-002 | news | 2025-04-11 | negative | A separate report claimed Acme One had three overheating incidents during field testing.",
+      "acme-contradict-001 | news | 2025-04-10 | positive | Acme Co. confirmed Acme One battery tests passed and no overheating incidents were recorded."
+    ]
+  },
+  {
+    "id": "mr-002",
+    "question": "How did sentiment about the new launch change before vs after 2025-04-10?",
+    "model_response": "Sentiment decreased after 2025-04-10. In simple terms: coverage became less negative and more positive after the split date. Before 2025-04-10, coverage was positive=0, neutral=0, negative=1. After 2025-04-10, coverage shifted to positive=2, neutral=2, negative=3.",
+    "citation_doc_ids": ["acme-0128", "acme-0193", "acme-1147"],
+    "applied_filters": {"before": {"end_date": "2025-04-10"}, "after": {"start_date": "2025-04-10"}},
+    "retrieved_context": [
+      "acme-0128 | social | 2025-02-03 | negative",
+      "acme-0193 | social | 2025-06-20 | negative",
+      "acme-1147 | news | 2025-08-13 | negative",
+      "acme-0226 | social | 2026-02-27 | neutral"
+    ]
+  },
+  {
+    "id": "mr-003",
+    "question": "Show negative news before 2025-02-10.",
+    "model_response": "A negative news brief said customer support queues remained elevated in multiple regions.",
+    "citation_doc_ids": ["acme-1497", "acme-0132", "acme-0505", "acme-0369"],
+    "applied_filters": {"source": "news", "sentiment": "negative", "end_date": "2025-02-10"},
+    "retrieved_context": [
+      "acme-1497 | news | 2025-01-02 | negative",
+      "acme-0132 | news | 2025-01-03 | negative",
+      "acme-0505 | news | 2025-02-10 | negative",
+      "acme-0369 | news | 2025-01-24 | negative"
+    ]
+  },
+  {
+    "id": "mr-004",
+    "question": "What changed in social sentiment after 2026-01-01?",
+    "model_response": "Sentiment decreased after 2026-01-01. In simple terms: coverage became less negative and more positive after the split date. Before 2026-01-01, coverage was positive=1, neutral=10, negative=1. After 2026-01-01, coverage shifted to positive=1, neutral=3, negative=0.",
+    "citation_doc_ids": ["acme-0639", "acme-0233", "acme-0177", "acme-1215"],
+    "applied_filters": {"before": {"source": "social", "end_date": "2026-01-01"}, "after": {"source": "social", "start_date": "2026-01-01"}},
+    "retrieved_context": [
+      "acme-0639 | social | 2025-01-07 | neutral",
+      "acme-0233 | social | 2025-09-06 | neutral",
+      "acme-0371 | social | 2025-07-11 | neutral",
+      "acme-0177 | social | 2026-03-24 | neutral",
+      "acme-1215 | social | 2026-01-18 | neutral",
+      "acme-0226 | social | 2026-02-27 | neutral"
+    ]
+  },
+  {
+    "id": "mr-005",
+    "question": "Which report said there were no overheating incidents in Acme One tests?",
+    "model_response": "Acme Co. confirmed Acme One battery tests passed and no overheating incidents were recorded.",
+    "citation_doc_ids": ["acme-contradict-001"],
+    "applied_filters": {},
+    "retrieved_context": [
+      "acme-contradict-001 | news | 2025-04-10 | positive"
+    ]
+  },
+  {
+    "id": "mr-006",
+    "question": "Which report claimed three overheating incidents during field testing?",
+    "model_response": "A separate report claimed Acme One had three overheating incidents during field testing.",
+    "citation_doc_ids": ["acme-contradict-002"],
+    "applied_filters": {},
+    "retrieved_context": [
+      "acme-contradict-002 | news | 2025-04-11 | negative"
+    ]
+  },
+  {
+    "id": "mr-007",
+    "question": "What negative news mentioned warehouse automation causing shipping delays?",
+    "model_response": "Coverage said warehouse automation rollout caused temporary shipping delays at Acme Co.",
+    "citation_doc_ids": ["acme-anchor-003"],
+    "applied_filters": {"source": "news", "sentiment": "negative"},
+    "retrieved_context": [
+      "acme-anchor-003 | news | 2025-04-12 | negative"
+    ]
+  },
+  {
+    "id": "mr-008",
+    "question": "Which social posts praised eco-friendly packaging and cleaner design?",
+    "model_response": "Users praised Acme Co. for the new eco-friendly packaging launch and cleaner design.",
+    "citation_doc_ids": ["acme-anchor-002"],
+    "applied_filters": {"source": "social"},
+    "retrieved_context": [
+      "acme-anchor-002 | social | 2025-04-03 | positive"
+    ]
+  },
+  {
+    "id": "mr-009",
+    "question": "How did customer-support sentiment change from early April to late April 2025?",
+    "model_response": "Several posts argue customer sentiment dashboard launch caused confusion and avoidable delays. Retail observers noted early adopters reacted more strongly than average users. Creators and customers debated details in public replies.",
+    "citation_doc_ids": ["acme-0472", "acme-1157", "acme-1077", "acme-0299"],
+    "applied_filters": {},
+    "retrieved_context": [
+      "acme-0472 | social | 2025-10-22 | negative",
+      "acme-1157 | social | 2025-03-21 | negative",
+      "acme-1077 | news | 2025-09-19 | neutral",
+      "acme-0299 | social | 2025-09-05 | neutral",
+      "acme-0486 | social | 2025-08-22 | neutral",
+      "acme-0282 | news | 2025-11-19 | positive"
+    ]
+  },
+  {
+    "id": "mr-010",
+    "question": "What was the difference between news sentiment and social sentiment in early 2026?",
+    "model_response": "Quarterly coverage in 2026 described launch sentiment as mixed despite stronger sales.",
+    "citation_doc_ids": ["acme-anchor-013", "acme-1137", "acme-0721", "acme-0153"],
+    "applied_filters": {"source": "news"},
+    "retrieved_context": [
+      "acme-anchor-013 | news | 2026-03-19 | neutral",
+      "acme-1137 | news | 2025-01-02 | neutral",
+      "acme-0721 | news | 2025-12-10 | neutral",
+      "acme-0153 | news | 2025-12-29 | neutral",
+      "acme-1077 | news | 2025-09-19 | neutral",
+      "acme-0792 | news | 2025-02-11 | neutral"
+    ]
+  }
+]

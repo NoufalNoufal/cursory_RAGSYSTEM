@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+numpy<2
+sentence-transformers
+transformers<5
+rank-bm25
+chromadb
+google-generativeai
+streamlit
+python-dotenv
+numpy<2
+transformers<5
